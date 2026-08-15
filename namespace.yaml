@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shashi-devops
+  labels:
+    project: 90-days-devops-challenge
+    owner: shashi
